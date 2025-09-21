@@ -1,0 +1,15 @@
+In python we have 14 data types:
+1)int
+2)float
+3)string
+4)complex
+5)bool
+6)range
+7)list
+8)tuple
+9)set
+10)dict
+11)bytes
+12)bytearray
+13)frozenset
+14)None
