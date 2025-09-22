@@ -1,0 +1,19 @@
+What is a function?
+
+* Function is a group of statements for a specific task, and executes some business logic and return some value.
+
+* Function can be created by using def keyword. 
+
+* Function can be created once and invoke n number of times.
+
+* The main advantage of function is code reusability.
+
+
+Types of arguments:
+====================
+Four types of arguments they are:
+    
+    1) positional arguments
+    2) keyword arguments
+    3) default arguments
+    4) variable lenght arguments (*)
